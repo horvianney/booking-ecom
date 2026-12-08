@@ -34,7 +34,7 @@ export function Hero() {
           <h1 className="font-display mx-auto mt-6 max-w-3xl text-4xl uppercase leading-[1.05] sm:text-5xl lg:text-6xl">
             Ta boutique e-commerce{" "}
             <span className="text-brand-gradient">prête à vendre</span>{" "}
-            <span className="text-[#e10a17]">en 24h.</span>
+            <span className="text-[#e10a17]">en 48h.</span>
           </h1>
         </Reveal>
 
